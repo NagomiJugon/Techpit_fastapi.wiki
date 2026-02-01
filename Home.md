@@ -4,7 +4,8 @@
 - 研修時の成果物
   - 技術スタック選定
   - トレーニング記録画面作成
-自分の欲しい機能を同実装すべきかを学習する目的で AI を使用しています
+
+自分の欲しい機能をどのように実装すべきかを学習する目的で AI を使用しています
 
 ## 技術スタック
 - フロントエンド  
@@ -27,46 +28,51 @@ GitHub Copilot（コード生成・リファクタリング）
 ## 画面レイアウト
 - ダッシュボート
   <details>
-    <summary>画面レイアウト（画像を表示）</summary>
+    <summary>画像を表示</summary>
     <img alt="localhost_3001_dashboard" src="https://github.com/user-attachments/assets/cac5f426-30ae-40a1-9973-06915b922e45" />
   </details>
 - トレーニング記録　登録画面
   <details>
-    <summary>画面レイアウト（画像を表示）</summary>
+    <summary>画像を表示</summary>
     <img alt="localhost_3001_workout" src="https://github.com/user-attachments/assets/2d6c36fe-57f9-4aa4-8c53-88a1dc1d6010" />
   </details>
 - トレーニング記録　編集画面
   <details>
-    <summary>画面レイアウト（画像を表示）</summary>
+    <summary>画像を表示</summary>
     <img alt="localhost_3001_workout_edit" src="https://github.com/user-attachments/assets/29d978bd-2f73-409d-9938-3bb56530469e" />
   </details>
 - トレーニング記録　履歴画面
   <details>
-    <summary>画面レイアウト（画像を表示）</summary>
-        
+    <summary>画像を表示</summary>
+    <img alt="localhost_3001_history" src="https://github.com/user-attachments/assets/9365314f-5c21-482b-adbf-c3dbf1672564" />    
   </details>
 - 設定　トレーニング種別　編集画面
   <details>
-    <summary>画面レイアウト（画像を表示）</summary>
-        
+    <summary>画像を表示</summary>
+    <img alt="localhost_3001_settings_categories" src="https://github.com/user-attachments/assets/76fbcf0a-cb53-4771-9f8d-4d2da97debcd" />
   </details>
 - 設定　トレーニング種目　編集画面
   <details>
-    <summary>画面レイアウト（画像を表示）</summary>
-        
+    <summary>画像を表示</summary>
+    <img alt="localhost_3001_settings_exercises" src="https://github.com/user-attachments/assets/6fb953b0-18e0-40d1-b265-f3847ce7c67c" />  
   </details>
 - カレンダー（月表示）
   <details>
-    <summary>画面レイアウト（画像を表示）</summary>
-        
+    <summary>画像を表示</summary>
+    <img alt="localhost_3001_calendar_month" src="https://github.com/user-attachments/assets/22f27a78-6f5b-4e05-97d4-4e092f5b1fcb" />    
+  </details>
+- カレンダー（月表示　詳細）
+  <details>
+    <summary>画像を表示</summary>
+    <img alt="localhost_3001_calendar_month_detail" src="https://github.com/user-attachments/assets/cc7fc84d-8169-4916-adb4-ce12da3b04c1" />
   </details>
 - カレンダー（週表示）
   <details>
-    <summary>画面レイアウト（画像を表示）</summary>
-        
+    <summary>画像を表示</summary>
+    <img alt="localhost_3001_calendar_week" src="https://github.com/user-attachments/assets/efc4ec5e-8628-40ec-a4ff-62e93c555533" />
   </details>
 - カレンダー（年表示）
   <details>
-    <summary>画面レイアウト（画像を表示）</summary>
-        
+    <summary>画像を表示</summary>
+    <img alt="localhost_3001_calendar_year" src="https://github.com/user-attachments/assets/a2eff409-f4a3-48e5-971e-cde296753c0d" />
   </details>
