@@ -7,6 +7,10 @@
 
 自分の欲しい機能をどのように実装すべきかを学習する目的で AI を使用しています
 
+## 技術スタック選定基準
+- フロントエンドとバックエンドの分離
+- 
+
 ## 技術スタック
 - フロントエンド  
 React（SPA構築）  
@@ -19,8 +23,9 @@ Preline UI（UI のベースデザイン）
 FastAPI（REST API の構築）  
 MySQL（データベース）
 
-- インフラ  
-Docker（ローカル環境のみ）    
+- 開発ツール  
+Docker（ローカル環境のみ）  
+openapi-typescript（Single Source of Truth）
 
 - AI  
 GitHub Copilot（コード生成・リファクタリング）
