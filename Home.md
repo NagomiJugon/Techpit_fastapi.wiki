@@ -34,27 +34,55 @@ openapi-typescript（Single Source of Truth）
 - AI  
 GitHub Copilot（コード生成・リファクタリング）
 
-## 画面レイアウト
+## 機能一覧
 - ダッシュボート
-  <details>
-    <summary>画像を表示</summary>
-    <img alt="localhost_3001_dashboard" src="https://github.com/user-attachments/assets/cac5f426-30ae-40a1-9973-06915b922e45" />
-  </details>
+  - URL: `/dashboard`
+
+  - 機能:
+    - 総トレーニング日数、総セット数の表示
+    - 今月・今週のトレーニング日数の表示
+    - 月別トレーニング回数のグラフ（棒グラフ）
+    - 部位別トレーニング回数のグラフ（ドーナツチャート）
+    - 最近のトレーニング記録一覧（直近5件）
+  - レイアウト
+    <details>
+      <summary>画像を表示</summary>
+      <img alt="localhost_3001_dashboard" src="https://github.com/user-attachments/assets/cac5f426-30ae-40a1-9973-06915b922e45" />
+    </details>
 - トレーニング記録　登録画面
-  <details>
-    <summary>画像を表示</summary>
-    <img alt="localhost_3001_workout" src="https://github.com/user-attachments/assets/2d6c36fe-57f9-4aa4-8c53-88a1dc1d6010" />
-  </details>
-- トレーニング記録　編集画面
-  <details>
-    <summary>画像を表示</summary>
-    <img alt="localhost_3001_workout_edit" src="https://github.com/user-attachments/assets/29d978bd-2f73-409d-9938-3bb56530469e" />
-  </details>
+  - URL: `/workout`
+
+  - 機能:
+    - トレーニング記録の新規作成フォーム
+    - 本日のトレーニング記録一覧表示
+  - レイアウト
+    <details>
+      <summary>画像を表示</summary>
+      <img alt="localhost_3001_workout" src="https://github.com/user-attachments/assets/2d6c36fe-57f9-4aa4-8c53-88a1dc1d6010" />
+    </details>
+- トレーニング記録　編集モーダル
+  - URL: `/workout`
+  - 機能:
+    - 記録の更新・削除機能
+  - レイアウト
+    <details>
+      <summary>画像を表示</summary>
+      <img alt="localhost_3001_workout_edit" src="https://github.com/user-attachments/assets/29d978bd-2f73-409d-9938-3bb56530469e" />
+    </details>
 - トレーニング記録　履歴画面
-  <details>
-    <summary>画像を表示</summary>
-    <img alt="localhost_3001_history" src="https://github.com/user-attachments/assets/9365314f-5c21-482b-adbf-c3dbf1672564" />    
-  </details>
+  - URL: `/history`
+
+  - 機能:
+    - フィルター機能（カテゴリー、種目、期間指定）
+    - トレーニング記録の検索
+    - ページネーション機能（100件/ページ）
+    - 記録の削除機能
+    - 総件数・現在のページ位置の表示
+  - レイアウト
+    <details>
+      <summary>画像を表示</summary>
+      <img alt="localhost_3001_history" src="https://github.com/user-attachments/assets/9365314f-5c21-482b-adbf-c3dbf1672564" />    
+    </details>
 - 設定　トレーニング種別　編集画面
   <details>
     <summary>画像を表示</summary>
