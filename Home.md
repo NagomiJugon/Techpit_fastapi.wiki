@@ -85,10 +85,10 @@ GitHub Copilot（コード生成・リファクタリング）
 - 設定　トレーニング種別　編集画面
   - URL: `/categories`
   - 機能:
-    - トレーニング種別の新規追加
-    - トレーニング種別の編集
-    - トレーニング種別の削除
-    - トレーニング種別一覧表示
+    - 新規追加
+    - 編集
+    - 削除
+    - 一覧表示
   - レイアウト
     <details>
       <summary>画像を表示</summary>
@@ -97,15 +97,15 @@ GitHub Copilot（コード生成・リファクタリング）
 - 設定　トレーニング種目　編集画面
   - URL: `/exercises`
   - 機能:
-    - トレーニング種別の新規追加
-    - カテゴリー別の種別設定
-    - トレーニング種別の編集（インライン編集）
-    - トレーニング種別の削除
-    - 種別一覧表示
-  <details>
-    <summary>画像を表示</summary>
-    <img alt="localhost_3001_settings_exercises" src="https://github.com/user-attachments/assets/6fb953b0-18e0-40d1-b265-f3847ce7c67c" />  
-  </details>
+    - 新規追加
+    - 編集
+    - 削除
+    - 一覧表示
+  - レイアウト
+    <details>
+      <summary>画像を表示</summary>
+      <img alt="localhost_3001_settings_exercises" src="https://github.com/user-attachments/assets/6fb953b0-18e0-40d1-b265-f3847ce7c67c" />  
+    </details>
 - カレンダー（月表示）
   - URL: `/calendar`
   - 機能:
