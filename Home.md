@@ -149,3 +149,5 @@ GitHub Copilot（コード生成・リファクタリング）
       <summary>画像を表示</summary>
       <img alt="localhost_3001_calendar_year" src="https://github.com/user-attachments/assets/a2eff409-f4a3-48e5-971e-cde296753c0d" />
     </details>
+## API仕様書
+https://nagomijugon.github.io/Techpit_fastapi/back/docs/api-documentation.html
