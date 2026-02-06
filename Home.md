@@ -71,7 +71,6 @@ GitHub Copilot（コード生成・リファクタリング）
     </details>
 - トレーニング記録　履歴画面
   - URL: `/history`
-
   - 機能:
     - フィルター機能（カテゴリー、種目、期間指定）
     - トレーニング記録の検索
@@ -84,32 +83,69 @@ GitHub Copilot（コード生成・リファクタリング）
       <img alt="localhost_3001_history" src="https://github.com/user-attachments/assets/9365314f-5c21-482b-adbf-c3dbf1672564" />    
     </details>
 - 設定　トレーニング種別　編集画面
-  <details>
-    <summary>画像を表示</summary>
-    <img alt="localhost_3001_settings_categories" src="https://github.com/user-attachments/assets/76fbcf0a-cb53-4771-9f8d-4d2da97debcd" />
-  </details>
+  - URL: `/categories`
+  - 機能:
+    - トレーニング種別の新規追加
+    - トレーニング種別の編集
+    - トレーニング種別の削除
+    - トレーニング種別一覧表示
+  - レイアウト
+    <details>
+      <summary>画像を表示</summary>
+      <img alt="localhost_3001_settings_categories" src="https://github.com/user-attachments/assets/76fbcf0a-cb53-4771-9f8d-4d2da97debcd" />
+    </details>
 - 設定　トレーニング種目　編集画面
+  - URL: `/exercises`
+  - 機能:
+    - トレーニング種別の新規追加
+    - カテゴリー別の種別設定
+    - トレーニング種別の編集（インライン編集）
+    - トレーニング種別の削除
+    - 種別一覧表示
   <details>
     <summary>画像を表示</summary>
     <img alt="localhost_3001_settings_exercises" src="https://github.com/user-attachments/assets/6fb953b0-18e0-40d1-b265-f3847ce7c67c" />  
   </details>
 - カレンダー（月表示）
-  <details>
-    <summary>画像を表示</summary>
-    <img alt="localhost_3001_calendar_month" src="https://github.com/user-attachments/assets/22f27a78-6f5b-4e05-97d4-4e092f5b1fcb" />    
-  </details>
+  - URL: `/calendar`
+  - 機能:
+    - 週表示・月表示・年表示の切り替え
+    - トレーニング記録のカレンダー表示
+    - 日付ごとのトレーニング記録一覧
+
+    - 日付クリックで詳細モーダル表示
+  - レイアウト
+    <details>
+      <summary>画像を表示</summary>
+      <img alt="localhost_3001_calendar_month" src="https://github.com/user-attachments/assets/22f27a78-6f5b-4e05-97d4-4e092f5b1fcb" />    
+    </details>
 - カレンダー（月表示　詳細）
-  <details>
-    <summary>画像を表示</summary>
-    <img alt="localhost_3001_calendar_month_detail" src="https://github.com/user-attachments/assets/cc7fc84d-8169-4916-adb4-ce12da3b04c1" />
-  </details>
+  - URL: `/calendar`
+  - 機能:
+    - 日付ごとのトレーニング記録一覧
+  - レイアウト
+    <details>
+      <summary>画像を表示</summary>
+      <img alt="localhost_3001_calendar_month_detail" src="https://github.com/user-attachments/assets/cc7fc84d-8169-4916-adb4-ce12da3b04c1" />
+    </details>
 - カレンダー（週表示）
-  <details>
-    <summary>画像を表示</summary>
-    <img alt="localhost_3001_calendar_week" src="https://github.com/user-attachments/assets/efc4ec5e-8628-40ec-a4ff-62e93c555533" />
-  </details>
+  - URL: `/calendar`
+  - 機能:
+    - 週表示・月表示・年表示の切り替え
+    - 日付ごとのトレーニング記録一覧
+  - レイアウト
+    <details>
+      <summary>画像を表示</summary>
+      <img alt="localhost_3001_calendar_week" src="https://github.com/user-attachments/assets/efc4ec5e-8628-40ec-a4ff-62e93c555533" />
+    </details>
 - カレンダー（年表示）
-  <details>
-    <summary>画像を表示</summary>
-    <img alt="localhost_3001_calendar_year" src="https://github.com/user-attachments/assets/a2eff409-f4a3-48e5-971e-cde296753c0d" />
-  </details>
+  - URL: `/calendar`
+  - 機能:
+    - 週表示・月表示・年表示の切り替え
+    - トレーニング強度の視覚化（色分け）
+    - 月をクリックで月表示画面に遷移
+  - レイアウト
+    <details>
+      <summary>画像を表示</summary>
+      <img alt="localhost_3001_calendar_year" src="https://github.com/user-attachments/assets/a2eff409-f4a3-48e5-971e-cde296753c0d" />
+    </details>
